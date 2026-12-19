@@ -41,7 +41,7 @@ A FastAPI-based text generation service using OpenAI's GPT-2 model, containerize
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/0Xuser100/Build-Machine-Learning-Apps-with-Hugging-Face-s-Docker-Spaces.git
+   git clone https://github.com/mahmoud-abdelhamid-ai/Build-Machine-Learning-Apps-with-Hugging-Face-s-Docker-Spaces.git
    
    cd "Build Machine Learning Apps with Hugging Face's Docker Spaces"
    ```
